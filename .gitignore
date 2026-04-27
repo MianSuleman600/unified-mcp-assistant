@@ -1,0 +1,4 @@
+node_modules/
+.env
+.notion-oauth.json
+.ting-oauth.json
